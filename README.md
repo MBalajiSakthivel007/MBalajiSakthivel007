@@ -6,9 +6,8 @@
 ![Deep Learning](https://img.shields.io/badge/Deep%20Learning-CNN-red)
 ![Status](https://img.shields.io/badge/Profile-Active-success)
 
-🎓 Computer Science Engineering student at **Amrita Vishwa Vidyapeetham**  
+🎓 BTech Computer Science Engineering student at **Amrita Vishwa Vidyapeetham**  
 💡 Passionate about building impactful software solutions and applying machine learning to real-world problems  
-🚀 Curious learner, problem solver, and team player committed to continuous growth  
 
 ---
 
@@ -47,8 +46,8 @@
 - 💻 Software Development  
 - 🤖 Machine Learning & Artificial Intelligence  
 - 👁️ Computer Vision  
-- ⚙️ Data Structures & Algorithms  
-- ☁️ Cloud Computing  
+- ⚙️ Data Structures & Algorithms
+- ☁️ Edge and Cloud Computing  
 - 🧩 Problem Solving  
 
 ---
@@ -59,19 +58,10 @@
 - Real-world problem-solving systems  
 - Academic and innovation-focused projects  
 
----
 
-## 📂 Featured Project
-🔹 **Facial Expression Recognition using CNN**  
-CNN-based emotion recognition system enhanced with digital image processing techniques to handle real-world lighting and noise variations.  
-👉 *(Check pinned repositories)*
-
----
 
 ## 📫 How to Reach Me
-✉️ Email: **your-email@gmail.com**  
-💼 LinkedIn: **your-linkedin-profile**  
+✉️ Email: **mbalajisakthivel40@gmail.com** 
+💼 LinkedIn: **https://www.linkedin.com/in/balaji-sakthivel-452795357/**  
 
 ---
-
-> *“The highest activity a human being can attain is learning for understanding, because to understand is to be free.”*
